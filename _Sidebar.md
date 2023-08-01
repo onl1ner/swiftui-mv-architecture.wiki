@@ -1,0 +1,4 @@
+- [Home](https://github.com/onl1ner/swiftui-mv-architecture/wiki)
+- [Model](https://github.com/onl1ner/swiftui-mv-architecture/wiki/Model)
+- [View](https://github.com/onl1ner/swiftui-mv-architecture/wiki/View)
+- [Discussion](https://github.com/onl1ner/swiftui-mv-architecture/wiki/Discussion)
